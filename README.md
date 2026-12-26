@@ -2,7 +2,7 @@
 
 Ten small, self-contained Jetpack Compose samples: mini games, animated charts, and gesture and Canvas experiments. Each one is written to be read, copied and changed.
 
-All samples are in [`MainActivity.kt`](app/src/main/java/com/ardakazanci/jetpackcomposeplaygrounds/MainActivity.kt).
+Each sample has its own file in [`samples`](app/src/main/java/com/ardakazanci/jetpackcomposeplaygrounds/samples). Run the app to open them from a list.
 
 ## Samples
 
@@ -34,7 +34,7 @@ All samples are in [`MainActivity.kt`](app/src/main/java/com/ardakazanci/jetpack
 | `SnowFallAction` | `Canvas`, `onSizeChanged`, `LaunchedEffect` |
 | `LineGraphScreen` | `Animatable`, `Canvas` |
 | `CustomBarChartWithAnimation` | `animateFloatAsState`, `Brush` |
-| `ScratchCardView` | `detectDragGestures`, `PorterDuff.Mode.CLEAR` |
+| `ScratchCardView` | `BlendMode.Clear`, `CompositingStrategy.Offscreen` |
 | `SnakeGame` | `detectDragGestures`, `Canvas` |
 | `RotatableDraggableImage` | `graphicsLayer`, `detectDragGestures`, `Path` |
 | `FlipCard` | `graphicsLayer` 3D rotation, `cameraDistance` |
@@ -44,23 +44,14 @@ All samples are in [`MainActivity.kt`](app/src/main/java/com/ardakazanci/jetpack
 ## Try a sample
 
 1. Clone the repository and open it in Android Studio.
-2. In `MainActivity`, call the sample you want inside the theme:
+2. Run the app on a device or emulator with Android 7.0 (API 24) or later.
+3. Pick a sample from the list.
 
-```kotlin
-setContent {
-    JetpackComposePlaygroundsTheme {
-        SnakeGame()
-    }
-}
-```
-
-3. Run the app on a device or emulator with Android 7.0 (API 24) or later.
-
-Some samples use placeholder icons where the GIFs show custom artwork. Replace the drawables marked `your image` with your own.
+Some samples use simple placeholder drawings where the GIFs show custom artwork. Replace the `sample_*` drawables with your own.
 
 ## Contributing
 
-Issues and pull requests are welcome. For a new sample, please keep it in a single composable where you can, and add a short GIF.
+Issues and pull requests are welcome. For a new sample, add a file to `samples`, list it in [`SampleGallery.kt`](app/src/main/java/com/ardakazanci/jetpackcomposeplaygrounds/SampleGallery.kt), and include a short GIF.
 
 ## License
 
