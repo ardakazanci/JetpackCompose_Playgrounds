@@ -1,5 +1,14 @@
 # Jetpack Compose Playgrounds
 
+<p>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose"></a>
+  <img src="https://img.shields.io/badge/min_SDK-24-3DDC84?logo=android&amp;logoColor=white" alt="Minimum SDK 24">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ardakazanci/JetpackCompose_Playgrounds?color=blue" alt="License"></a>
+  <a href="https://github.com/sponsors/ardakazanci"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&amp;logoColor=white" alt="Sponsor on GitHub"></a>
+  <a href="https://buymeacoffee.com/ardakazanci"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?logo=buymeacoffee&amp;logoColor=000000" alt="Support on Buy Me a Coffee"></a>
+</p>
+
 Ten small, self-contained Jetpack Compose samples: mini games, animated charts, and gesture and Canvas experiments. Each one is written to be read, copied and changed.
 
 Each sample has its own file in [`samples`](app/src/main/java/com/ardakazanci/jetpackcomposeplaygrounds/samples). Run the app to open them from a list.
